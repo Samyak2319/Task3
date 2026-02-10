@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #e6db9b;
+}
+
+/* Main Container */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    background-color: #f7f2d8;
+    border: 1px solid #cfc68a;
+    display: grid;
+    grid-template-rows: auto auto 1fr auto;
+}
+
+/* Header */
+.header {
+    background: #b9d82c;
+    padding: 40px;
+    text-align: right;
+}
+
+/* Navigation */
+.nav {
+    background: #f1eccb;
+    padding: 10px 30px;
+    border-top: 1px solid #cfc68a;
+    border-bottom: 1px solid #cfc68a;
+}
+
+.nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.nav a {
+    padding-left: 85px ;
+    text-decoration: none;
+    color: #333;
+    font-size: 14px;
+}
+
+/* Content Grid */
+.content {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Sidebar */
+.sidebar-box {
+    background: #e0e77a;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.sidebar-box h3 {
+    background: #b9d82c;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+
+.sidebar-box h3::before {
+    content: "➜ ";
+}
+
+.sidebar-box ul {
+    list-style: none;
+}
+
+.sidebar-box li {
+    padding: 6px 0;
+    border-bottom: 1px dotted #777;
+}
+
+/* Main Content */
+.main-content h2 {
+    margin-bottom: 10px;
+}
+
+.main-content p {
+    line-height: 22px;
+    margin-bottom: 15px;
+}
+
+/* Inner Columns */
+.columns {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.read-more {
+    background: #b9d82c;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+}
+
+/* Footer */
+.footer {
+    background: #b9d82c;
+    text-align: center;
+    padding: 15px;
+    border-top: 1px solid #cfc68a;
+}
+
+
+@media (max-width: 900px) {
+    .content {
+        grid-template-columns: 1fr;
+    }
+
+    .columns {
+        grid-template-columns: 1fr;
+    }
+
+    .header {
+        text-align: center;
+    }
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+    .nav ul {
+        justify-content: center;
+    }
+
+    .container {
+        margin: 0 10px;
+    }
+}
